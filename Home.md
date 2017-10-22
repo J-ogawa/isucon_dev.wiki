@@ -20,6 +20,19 @@ ssh isucon@163.43.29.251
 ssh isucon@59.106.213.87
 ```
 
+## systemd
+… 😓 
+
+### 稼働一覧
+`sudo systemctl list-units --type=service | grep isubata`
+
+```
+$ sudo systemctl stop    isubata.python.service
+$ sudo systemctl disable isubata.python.service
+$ sudo systemctl start  isubata.golang.service
+$ sudo systemctl enable isubata.golang.service
+```
+
 ## spec
 
 ```
