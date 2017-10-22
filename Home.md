@@ -37,6 +37,11 @@ $ sudo systemctl disable isubata.python.service
 $ sudo systemctl start  isubata.ruby.service
 $ sudo systemctl enable isubata.ruby.service
 ```
+### services
+```
+nginx.service
+mysql.service
+```
 
 ## spec
 
