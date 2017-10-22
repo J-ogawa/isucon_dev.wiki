@@ -31,6 +31,7 @@ ssh isucon@59.106.213.87
 `sudo systemctl restart isubata.ruby.service`
 
 ```
+# enableが自動起動
 $ sudo systemctl stop    isubata.python.service
 $ sudo systemctl disable isubata.python.service
 $ sudo systemctl start  isubata.ruby.service
