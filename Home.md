@@ -1,5 +1,11 @@
 # env
 
+```
+ISUBATA_DB_HOST=db
+ISUBATA_DB_USER=isucon
+ISUBATA_DB_PASSWORD=isucon
+```
+
 |Name|Local IP|Global IP||
 |---|---|---|---|
 |app3511|192.168.101.1|59.106.217.62|
