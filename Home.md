@@ -8,7 +8,7 @@ http://59.106.217.62/
 
 http://163.43.29.251/
 
-http://59.106.213.87/
+**3番目がmysql**
 
 ## pass
 **JWOyAfMYZsA23sSmcaH4opyr**
