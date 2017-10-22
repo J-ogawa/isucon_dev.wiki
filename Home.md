@@ -23,14 +23,18 @@ ssh isucon@59.106.213.87
 ## systemd
 … 😓 
 
+### 定義
+`/etc/systemd/system/isubata.ruby.service`
 ### 稼働一覧
 `sudo systemctl list-units --type=service | grep isubata`
+### 再起動
+`sudo systemctl restart isubata.ruby.service`
 
 ```
 $ sudo systemctl stop    isubata.python.service
 $ sudo systemctl disable isubata.python.service
-$ sudo systemctl start  isubata.golang.service
-$ sudo systemctl enable isubata.golang.service
+$ sudo systemctl start  isubata.ruby.service
+$ sudo systemctl enable isubata.ruby.service
 ```
 
 ## spec
